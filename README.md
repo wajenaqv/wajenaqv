@@ -1,4 +1,9 @@
-<a href="https://heywajih.com"><img src="header.svg" alt="Terminal: whoami prints Mohammad Wajih, Senior Software Engineer II at Careem, Dubai. Side projects: afterglow, hubtty, nubless." width="100%"></a>
+<a href="https://heywajih.com">
+  <picture>
+    <source media="(max-width: 600px)" srcset="header-mobile.svg">
+    <img src="header.svg" alt="Terminal: whoami prints Mohammad Wajih, Senior Software Engineer II at Careem, Dubai. Side projects: afterglow, hubtty, nubless." width="100%">
+  </picture>
+</a>
 
 <p align="center">
   <a href="https://heywajih.com"><img alt="heywajih.com" src="https://img.shields.io/badge/heywajih.com-33ff99?style=flat-square&labelColor=000000&label=site"></a>
