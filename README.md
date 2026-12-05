@@ -42,4 +42,4 @@ I broke the little joystick on the back of my monitor, and with it every setting
 
 ## Elsewhere
 
-[heywajih.com](https://heywajih.com) is the long version, as a terminal.
+The long version lives at [heywajih.com](https://heywajih.com).
