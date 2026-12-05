@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="560" viewBox="0 0 480 560" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="600" viewBox="0 0 480 600" role="img" aria-labelledby="t d">
   <title id="t">wajih@dubai</title>
   <desc id="d">A terminal: whoami prints Mohammad Wajih, Senior Software Engineer II at Careem, Dubai. Day job: Careem Food, AskCareem and the Careem MCP. Side projects: afterglow, hubtty, nubless.</desc>
   <defs>
@@ -15,7 +15,7 @@
       <stop offset="0.65" stop-color="#000" stop-opacity="0"/>
       <stop offset="1" stop-color="#000" stop-opacity="0.45"/>
     </radialGradient>
-    <clipPath id="screen"><rect width="480" height="560" rx="12"/></clipPath>
+    <clipPath id="screen"><rect width="480" height="600" rx="12"/></clipPath>
   </defs>
   <style>
     text { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 15px; white-space: pre; }
@@ -41,7 +41,7 @@
   </style>
 
   <g clip-path="url(#screen)">
-    <rect width="480" height="560" fill="#000"/>
+    <rect width="480" height="600" fill="#000"/>
     <rect width="480" height="30" fill="#0a140f"/>
     <circle cx="20" cy="15" r="5" fill="#1f3a2c"/>
     <circle cx="38" cy="15" r="5" fill="#1f3a2c"/>
@@ -62,13 +62,17 @@
       <text x="24" y="418" xml:space="preserve" class="ln l4"><tspan class="acc">Careem MCP  </tspan><tspan class="dim">  Careem's MCP server</tspan></text>
 
       <text x="24" y="456" xml:space="preserve" class="ln l5"><tspan class="ps">$ </tspan><tspan class="cmd">ls ~/after-hours</tspan></text>
-      <text x="24" y="478" xml:space="preserve" class="ln l6 out">afterglow/   hubtty/   nubless/</text>
-      <text x="24" y="498" xml:space="preserve" class="ln l6 dim"># hobby projects, Rust</text>
+      <!-- live:start -->
+      <text x="24" y="478" xml:space="preserve" class="ln l6"><tspan class="out">afterglow/  </tspan><tspan class="dim">v0.1.25</tspan></text>
+      <text x="24" y="498" xml:space="preserve" class="ln l6"><tspan class="out">hubtty/     </tspan><tspan class="dim">v0.1.5</tspan></text>
+      <text x="24" y="518" xml:space="preserve" class="ln l6"><tspan class="out">nubless/    </tspan><tspan class="dim">v0.1.0</tspan></text>
+      <text x="24" y="538" xml:space="preserve" class="ln l6 dim"># newest release: afterglow, 5 Dec</text>
+      <!-- live:end -->
 
-      <text x="24" y="536" xml:space="preserve" class="ln l7"><tspan class="ps">$ </tspan></text>
-      <rect class="cur" x="43" y="523" width="9" height="17" fill="#33ff99"/>
+      <text x="24" y="576" xml:space="preserve" class="ln l7"><tspan class="ps">$ </tspan></text>
+      <rect class="cur" x="43" y="563" width="9" height="17" fill="#33ff99"/>
     </g>
 
-    <rect width="480" height="560" fill="url(#vig)"/>
+    <rect width="480" height="600" fill="url(#vig)"/>
   </g>
 </svg>

@@ -65,7 +65,10 @@
       <text x="28" y="285" xml:space="preserve" class="ln l4"><tspan class="acc">Careem MCP  </tspan><tspan class="dim">  Careem's MCP server</tspan></text>
 
       <text x="28" y="322" xml:space="preserve" class="ln l5"><tspan class="ps">$ </tspan><tspan class="cmd">ls ~/after-hours</tspan></text>
-      <text x="28" y="343" xml:space="preserve" class="ln l6"><tspan class="out">afterglow/   hubtty/   nubless/</tspan><tspan class="dim">        # hobby projects, Rust</tspan></text>
+      <!-- live:start -->
+      <text x="28" y="343" xml:space="preserve" class="ln l6"><tspan class="out">afterglow/</tspan><tspan class="dim"> v0.1.25</tspan>   <tspan class="out">hubtty/</tspan><tspan class="dim"> v0.1.5</tspan>   <tspan class="out">nubless/</tspan><tspan class="dim"> v0.1.0</tspan></text>
+      <text x="504" y="343" xml:space="preserve" class="ln l6 dim"># newest release: afterglow, 5 Dec</text>
+      <!-- live:end -->
 
       <text x="28" y="378" xml:space="preserve" class="ln l7"><tspan class="ps">$ </tspan></text>
       <rect class="cur" x="46" y="366" width="9" height="16" fill="#33ff99"/>
