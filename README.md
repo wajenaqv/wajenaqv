@@ -45,6 +45,12 @@ I broke the little joystick on the back of my monitor, and with it every setting
 
 `Rust` · `DDC/CI` · `Windows` · [latest release](https://github.com/wajenaqv/nubless/releases/latest)
 
+### [Enliven](https://github.com/wajenaqv/enliven) · [Enliven for iPhone](https://github.com/wajenaqv/enliven-ios)
+
+Turns a short video into a Live Photo the iPhone Lock Screen actually plays, instead of the "Motion Not Available" that converter apps get. On the Mac as an app and a command-line tool, and on the iPhone itself.
+
+`Swift` · `SwiftUI` · `AVFoundation` · [Mac release](https://github.com/wajenaqv/enliven/releases/latest) · [iPhone app](https://github.com/wajenaqv/enliven-ios)
+
 ## Elsewhere
 
 The long version lives at [heywajih.com](https://heywajih.com).
