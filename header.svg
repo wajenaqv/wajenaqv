@@ -66,8 +66,8 @@
 
       <text x="28" y="322" xml:space="preserve" class="ln l5"><tspan class="ps">$ </tspan><tspan class="cmd">ls ~/after-hours</tspan></text>
       <!-- live:start -->
-      <text x="28" y="343" xml:space="preserve" class="ln l6"><tspan class="out">afterglow/</tspan><tspan class="dim"> v0.2.0</tspan>   <tspan class="out">hubtty/</tspan><tspan class="dim"> v0.1.5</tspan>   <tspan class="out">nubless/</tspan><tspan class="dim"> v0.1.0</tspan></text>
-      <text x="504" y="343" xml:space="preserve" class="ln l6 dim"># newest release: afterglow, 9 Dec</text>
+      <text x="28" y="343" xml:space="preserve" class="ln l6"><tspan class="out">afterglow/</tspan><tspan class="dim"> v0.2.1</tspan>   <tspan class="out">hubtty/</tspan><tspan class="dim"> v0.1.5</tspan>   <tspan class="out">nubless/</tspan><tspan class="dim"> v0.1.0</tspan></text>
+      <text x="504" y="343" xml:space="preserve" class="ln l6 dim"># newest release: afterglow, 11 Dec</text>
       <!-- live:end -->
 
       <text x="28" y="378" xml:space="preserve" class="ln l7"><tspan class="ps">$ </tspan></text>
