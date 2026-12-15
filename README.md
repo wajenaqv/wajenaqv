@@ -33,6 +33,12 @@ Living ASCII wallpapers for Windows and macOS. They sit behind your desktop icon
 
 `Tauri v2` · `Rust` · `JavaScript` · [website](https://afterglow.heywajih.com) · [latest release](https://github.com/wajenaqv/afterglow/releases/latest)
 
+### [Marco](https://github.com/wajenaqv/marco)
+
+Turn any old screen into a window. My first-generation iPad Air, stuck on iOS 12, now sits in an IKEA frame on my desk as a display and photo frame: a live ASCII wallpaper with a clock, the weather, what's playing on Spotify, the birthdays coming up and a photo slideshow, all changed from a remote page on my phone. Any tablet, laptop or phone with a browser works, and it runs on Cloudflare's free plan.
+
+`JavaScript` · `Vite` · `Cloudflare Workers` · `D1` · [setup guide](https://github.com/wajenaqv/marco/blob/main/docs/setup.md)
+
 ### [hubtty](https://github.com/wajenaqv/hubtty)
 
 A local, no-cloud controller for the HM Lab HubX USB hub and its 320 × 170 screen. I worked out the hub's USB protocol and wrote it up, so the app needs none of the vendor's software: clock faces, now-playing, a live power page and a spectrum, all drawn terminal-style.
