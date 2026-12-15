@@ -39,6 +39,12 @@ Turn any old screen into a window. My first-generation iPad Air, stuck on iOS 12
 
 `JavaScript` · `Vite` · `Cloudflare Workers` · `D1` · [setup guide](https://github.com/wajenaqv/marco/blob/main/docs/setup.md)
 
+### [Enliven](https://github.com/wajenaqv/enliven) · [Enliven for iPhone](https://github.com/wajenaqv/enliven-ios)
+
+Turns a short video into a Live Photo the iPhone Lock Screen actually plays, instead of the "Motion Not Available" that converter apps get. On the Mac as an app and a command-line tool, and on the iPhone itself.
+
+`Swift` · `SwiftUI` · `AVFoundation` · [Mac release](https://github.com/wajenaqv/enliven/releases/latest) · [iPhone app](https://github.com/wajenaqv/enliven-ios)
+
 ### [hubtty](https://github.com/wajenaqv/hubtty)
 
 A local, no-cloud controller for the HM Lab HubX USB hub and its 320 × 170 screen. I worked out the hub's USB protocol and wrote it up, so the app needs none of the vendor's software: clock faces, now-playing, a live power page and a spectrum, all drawn terminal-style.
@@ -50,12 +56,6 @@ A local, no-cloud controller for the HM Lab HubX USB hub and its 320 × 170 scre
 I broke the little joystick on the back of my monitor, and with it every setting. nubless changes brightness, picture mode and input from the desktop over DDC/CI, checks what the monitor did after each change, lets you take it back, and refuses the commands that could leave a screen dark for good.
 
 `Rust` · `DDC/CI` · `Windows` · [latest release](https://github.com/wajenaqv/nubless/releases/latest)
-
-### [Enliven](https://github.com/wajenaqv/enliven) · [Enliven for iPhone](https://github.com/wajenaqv/enliven-ios)
-
-Turns a short video into a Live Photo the iPhone Lock Screen actually plays, instead of the "Motion Not Available" that converter apps get. On the Mac as an app and a command-line tool, and on the iPhone itself.
-
-`Swift` · `SwiftUI` · `AVFoundation` · [Mac release](https://github.com/wajenaqv/enliven/releases/latest) · [iPhone app](https://github.com/wajenaqv/enliven-ios)
 
 ## Elsewhere
 
