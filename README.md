@@ -27,7 +27,7 @@ Hobby projects, built in evenings and weekends for my own desk.
 
 ### [AfterGlow](https://github.com/wajenaqv/afterglow)
 
-<a href="https://github.com/wajenaqv/afterglow"><img src="social/afterglow.png" alt="AfterGlow: living ASCII wallpapers that glow when something is waiting for you" width="100%"></a>
+<a href="https://github.com/wajenaqv/afterglow"><img src="social/afterglow.png" alt="AfterGlow: your desktop, quietly aware. An ASCII jellyfish wallpaper" width="100%"></a>
 
 Living ASCII wallpapers for Windows and macOS. They sit behind your desktop icons and glow in an app's colour when something is waiting for you, then fade. No popups, no badges, no sounds.
 
@@ -35,33 +35,33 @@ Living ASCII wallpapers for Windows and macOS. They sit behind your desktop icon
 
 ### [Marco](https://github.com/wajenaqv/marco)
 
-<a href="https://github.com/wajenaqv/marco"><img src="social/marco.jpg" alt="Marco: any old screen, a window on the coast" width="100%"></a>
+<a href="https://github.com/wajenaqv/marco"><img src="social/marco.jpg" alt="Marco: turn any old screen into a desk display" width="100%"></a>
 
-Turn any old screen into a window. My first-generation iPad Air, stuck on iOS 12, now sits in an IKEA frame on my desk as a display and photo frame: a live ASCII wallpaper with a clock, the weather, what's playing on Spotify, the birthdays coming up and a photo slideshow, all changed from a remote page on my phone. Any tablet, laptop or phone with a browser works, and it runs on Cloudflare's free plan.
+Turns any old screen into a desk display. My old iPad sits in an IKEA frame showing a live wallpaper, the clock, the weather, Spotify and photos, all set from my phone. Runs on Cloudflare's free plan.
 
 `JavaScript` · `Vite` · `Cloudflare Workers` · `D1` · [setup guide](https://github.com/wajenaqv/marco/blob/main/docs/setup.md)
 
 ### [Enliven](https://github.com/wajenaqv/enliven) · [Enliven for iPhone](https://github.com/wajenaqv/enliven-ios)
 
-<a href="https://github.com/wajenaqv/enliven"><img src="social/enliven.png" alt="Enliven for Mac and iPhone: bring your Lock Screen to life" width="100%"></a>
+<a href="https://github.com/wajenaqv/enliven"><img src="social/enliven.png" alt="Enliven for Mac and iPhone: an iPhone Lock Screen playing a Live Photo, with the app's key photo panel" width="100%"></a>
 
-Turns a short video into a Live Photo the iPhone Lock Screen actually plays, instead of the "Motion Not Available" that converter apps get. On the Mac as an app and a command-line tool, and on the iPhone itself.
+Turns a short video into a Live Photo the iPhone Lock Screen actually plays, instead of "Motion Not Available". A Mac app with a command-line tool, and an iPhone app.
 
 `Swift` · `SwiftUI` · `AVFoundation` · [Mac release](https://github.com/wajenaqv/enliven/releases/latest) · [iPhone app](https://github.com/wajenaqv/enliven-ios)
 
 ### [hubtty](https://github.com/wajenaqv/hubtty)
 
-<a href="https://github.com/wajenaqv/hubtty"><img src="social/hubtty.png" alt="hubtty: a local, no-cloud controller for the HM Lab HubX USB hub" width="100%"></a>
+<a href="https://github.com/wajenaqv/hubtty"><img src="social/hubtty.png" alt="hubtty: a clock face on the HubX USB hub's little screen" width="100%"></a>
 
-A local, no-cloud controller for the HM Lab HubX USB hub and its 320 × 170 screen. I worked out the hub's USB protocol and wrote it up, so the app needs none of the vendor's software: clock faces, now-playing, a live power page and a spectrum, all drawn terminal-style.
+A local app for the HM Lab HubX USB hub and its little screen: clock faces, now playing, a power page and a spectrum. I worked out the hub's USB protocol, so it needs none of the vendor's software.
 
 `Rust` · `Tauri v2` · `USB HID` · [protocol notes](https://github.com/wajenaqv/hubtty/blob/main/docs/protocol.md) · [latest release](https://github.com/wajenaqv/hubtty/releases/latest)
 
 ### [nubless](https://github.com/wajenaqv/nubless)
 
-<a href="https://github.com/wajenaqv/nubless"><img src="social/nubless.png" alt="nubless: your monitor’s settings from the desktop, for when its buttons break" width="100%"></a>
+<a href="https://github.com/wajenaqv/nubless"><img src="social/nubless.png" alt="nubless: your monitor’s settings from the desktop, for when its buttons break. A monitor showing its sliders" width="100%"></a>
 
-I broke the little joystick on the back of my monitor, and with it every setting. nubless changes brightness, picture mode and input from the desktop over DDC/CI, checks what the monitor did after each change, lets you take it back, and refuses the commands that could leave a screen dark for good.
+I broke the joystick on my monitor, and with it every setting. nubless changes brightness, picture mode and input from the desktop over DDC/CI, and lets you take any change back.
 
 `Rust` · `DDC/CI` · `Windows` · [latest release](https://github.com/wajenaqv/nubless/releases/latest)
 
