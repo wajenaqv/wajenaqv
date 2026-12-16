@@ -1,8 +1,5 @@
 <a href="https://heywajih.com">
-  <picture>
-    <source media="(max-width: 600px)" srcset="header-mobile.svg">
-    <img src="header.svg" alt="Terminal: whoami prints Mohammad Wajih, Senior Software Engineer II at Careem, Dubai. Side projects: afterglow, hubtty, nubless." width="100%">
-  </picture>
+  <img src="banner.gif" alt="Mohammad Wajih, Senior Software Engineer II at Careem, Dubai. A dark desk lit by a monitor showing AfterGlow's shimmer wallpaper, with Marco in an IKEA frame beside it." width="100%">
 </a>
 
 <p align="center">
