@@ -38,6 +38,14 @@ Turns any old screen into a desk display. My old iPad sits in an IKEA frame show
 
 `JavaScript` · `Vite` · `Cloudflare Workers` · `D1` · [setup guide](https://github.com/wajenaqv/marco/blob/main/docs/setup.md)
 
+### [Lumos](https://github.com/wajenaqv/lumos)
+
+<a href="https://github.com/wajenaqv/lumos"><img src="social/lumos.jpg" alt="Lumos: a small cube with a thin glowing frame, showing time at the PC and the weather" width="100%"></a>
+
+A small Wi-Fi weather cube on my desk, rebuilt as a status light. The whole screen turns red when I'm on a call, it shows when I'm muted on Discord, and the rest of the time it shows how long I've been at the PC and the weather. I wrote new firmware for the cube and put it on over Wi-Fi, without opening it.
+
+`Rust` · `Tauri v2` · `C` · `ESP32-C2` · [brand](https://github.com/wajenaqv/lumos/blob/main/brand/BRAND.md) · [latest release](https://github.com/wajenaqv/lumos/releases/latest)
+
 ### [Enliven](https://github.com/wajenaqv/enliven) · [Enliven for iPhone](https://github.com/wajenaqv/enliven-ios)
 
 <a href="https://github.com/wajenaqv/enliven"><img src="social/enliven.png" alt="Enliven for Mac and iPhone: an iPhone Lock Screen playing a Live Photo, with the app's key photo panel" width="100%"></a>
